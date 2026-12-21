@@ -2,7 +2,7 @@
 
 A mobile-first Progressive Web App (PWA) for practicing musical sight-reading. Master notes on the treble and bass clefs with a clean, distraction-free serif interface.
 
-[Live Demo](https://macdonaldr93.github.io/ledger-app/)
+[Live Demo](https://rymacs.github.io/ledger-app/)
 
 ## Features
 
@@ -40,7 +40,7 @@ The app follows standard engraving rules for better learning:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/macdonaldr93/ledger-app.git
+   git clone https://github.com/rymacs/ledger-app.git
    cd ledger-app
    ```
 
